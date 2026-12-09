@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | 13.3.0 | [`13.3.0`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/tree/13.3.0) | [`9d95889`](https://github.com/IEvangelist/profanity-filter/commit/9d95889a67d0935e5af511e7141cb72c3952abaf) | [`HARDENING.md`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/blob/13.3.0/HARDENING.md) |
 | 13.4.6.1 | [`13.4.6.1`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/tree/13.4.6.1) | [`9170754`](https://github.com/IEvangelist/profanity-filter/commit/917075453631f528be8f9160e08aab70bff74ac5) | [`HARDENING.md`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/blob/13.4.6.1/HARDENING.md) |
 | 13.4.6.2 | [`13.4.6.2`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/tree/13.4.6.2) | [`96fb7c0`](https://github.com/IEvangelist/profanity-filter/commit/96fb7c017b3219ea65c6a7ca70e5aed3ce5b4d7d) | [`HARDENING.md`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/blob/13.4.6.2/HARDENING.md) |
+| v17.0.0 | [`v17.0.0`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/tree/v17.0.0) | [`c3b73f9`](https://github.com/IEvangelist/profanity-filter/commit/c3b73f9f07a798dba7297c4e1e7ea0aec7bf64ce) | [`HARDENING.md`](https://github.com/chainguard-actions/IEvangelist-profanity-filter/blob/v17.0.0/HARDENING.md) |
 
 ## Privacy
 
